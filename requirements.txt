@@ -1,0 +1,5 @@
+pandas
+sentence-transformers
+openpyxl
+duckdb
+numpy
